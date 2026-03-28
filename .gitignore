@@ -1,0 +1,32 @@
+## Dépendances
+node_modules/
+*/node_modules/
+
+## Variables d'environnement (NE JAMAIS POUSSER)
+.env
+backend/.env
+frontend/.env
+
+## Build
+dist/
+build/
+frontend/dist/
+
+## Uploads (fichiers utilisateurs)
+backend/uploads/
+
+## Logs
+*.log
+npm-debug.log*
+
+## OS
+.DS_Store
+Thumbs.db
+
+## IDE
+.vscode/
+.idea/
+
+## Prisma
+backend/prisma/migrations/**/migration.sql
+.claude/
